@@ -1,0 +1,8 @@
+{
+  "name": "Copy of Graskills AI",
+  "description": "An intelligent, personalized Skill Growth Planner using Gemini AI to build custom 12-week learning roadmaps, context-aware tutoring, and knowledge-check quizzes.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
